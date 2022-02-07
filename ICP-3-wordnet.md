@@ -1,14 +1,14 @@
 ## ICP 3 Documentation (Word Net Extraction) 
 
-Description: The ICP-3 (Word Net Extraction) is taking the word and making the given tasks and find the relation between them.
-Objective : The object of this ICP is at the end to know how to perform the below task using the wordnet
-1.Hyponym (a more specific concept)
-2.Hypernym (a more general concept)
-3.Meronym (denotes a part of something)
-4.Holonym (denotes a membership to something)
-5.Entailment (denotes how verbs are involved)
+**Description**: The ICP-3 (Word Net Extraction) is taking the word and making the given tasks and find the relation between them.
+**Objective **: The object of this ICP is at the end to know how to perform the below task using the wordnet
+**1.Hyponym (a more specific concept)**
+**2.Hypernym (a more general concept)**
+**3.Meronym (denotes a part of something)**
+**4.Holonym (denotes a membership to something)**
+**5.Entailment (denotes how verbs are involved)**
 
-Design/Implementation : 
+**Design/Implementation **: 
 1) We have to import the required library files.
 ""
 # Import the required libraries
@@ -16,7 +16,7 @@ import nltk
 nltk.download('all')
 from nltk.corpus import wordnet"" 
  
-
+![](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Code%20and%20output%20screenshots/libraries.PNG)
 
 2) After importing the LIbraries, We are going to perform the below tasks given
 1.Hyponym (a more specific concept)
@@ -104,7 +104,11 @@ print('The Entailment of eat are: ')
 print(set(Entailment))
 print('\n')
 
-""
+![](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Code%20and%20output%20screenshots/code%20for%20given%20task.PNG)
+![](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Code%20and%20output%20screenshots/code%20for%20given%20task%202.PNG)
+![](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Code%20and%20output%20screenshots/code%20for%20given%20task%203.PNG)
+![](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Code%20and%20output%20screenshots/code%20for%20given%20task%204.PNG)
+ 
 6) Video Link:
  
 
