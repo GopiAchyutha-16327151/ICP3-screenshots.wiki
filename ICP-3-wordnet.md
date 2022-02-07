@@ -24,15 +24,15 @@ from nltk.corpus import wordnet""
 3.Meronym (denotes a part of something)
 4.Holonym (denotes a membership to something)
 5.Entailment (denotes how verbs are involved)
-Hypernyms and Hyponyms
+**Hypernyms and Hyponyms**
 A Hyponym is a type of Synset that has been modified for a specific purpose instead of a generic Synset. In terms of inheritance, it is similar to the concept of a “child class".
 Hypernyms exist in several shapes and sizes, but the Synset is the most popular. The terms hyponym and hypernym are opposed. A Synset’s hypernyms are returned in the form of an array of numbers.
-"For example, the words ‘banana’ and ‘mango’ are hyponyms for the word ‘fruit’. In this case, they are more specific concepts of the word ‘fruit’. Furthermore, the term “fruit” is a hypernym for the words “banana” and “mango” because it refers to the general idea of fruits."
-Meronyms and Holonyms
+"**For example, the words ‘banana’ and ‘mango’ are hyponyms for the word ‘fruit’. In this case, they are more specific concepts of the word ‘fruit’. Furthermore, the term “fruit” is a hypernym for the words “banana” and “mango” because it refers to the general idea of fruits."**
+**Meronyms and Holonyms**
 Meronyms and Holonyms create a part-to-whole relationship.
 The Meronym  represents the half, whereas the Holonym represents the whole. As you can see, the Meronym and Holonym both refer to the same thing, but in different ways.
-"For example, the word ‘bedroom’ is a Meronym for home. This is because the bedroom is considered a component of the house. Likewise, the nose, eyes, and mouth are Meronyms for the face."
-Entailments
+**"For example, the word ‘bedroom’ is a Meronym for home. This is because the bedroom is considered a component of the house. Likewise, the nose, eyes, and mouth are Meronyms for the face."**
+**Entailments**
 An entailment is similar to an insinuation, a conclusion that can only be derived from something even though it is not specifically expressed.
 ""
 # lets use word paint as an exqmple
