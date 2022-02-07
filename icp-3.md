@@ -57,6 +57,8 @@ for token1 in doc:
 ![](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Code%20and%20ouyput%20screenshots/converting%20text%20in%20POS%20and%20DEP.PNG)
 
 6) Video Link:
+https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4
+[ICP-3 Triplet extraction](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4)
 
 
 F. Conclusion :
