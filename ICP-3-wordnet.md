@@ -110,6 +110,7 @@ print('\n')
 ![](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Code%20and%20output%20screenshots/code%20for%20given%20task%204.PNG)
  
 6) Video Link:
+[Video for wordnet](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/video1595331824.mp4)
  
 
 F. Conclusion :
