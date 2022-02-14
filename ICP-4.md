@@ -148,5 +148,6 @@ E) Video :
 
 
 
+
 F. Conclusion :
 1) In this ICP 4 I have learned how to read the data from the CSV file, using the pyspark and perform the dataframes operation
