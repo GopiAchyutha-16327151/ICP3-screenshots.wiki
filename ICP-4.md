@@ -145,8 +145,7 @@ print(df4)""
 ![](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screenshot%20of%20code%20and%20output/mean.PNG)
 
 E) Video :
-
-
+[ICP -4 Explanation video](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/video1514934656.mp4)
 
 
 F. Conclusion :
