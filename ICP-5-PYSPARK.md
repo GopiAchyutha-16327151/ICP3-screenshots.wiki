@@ -834,10 +834,7 @@ synonyms.show(5)
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/ICP%205%20total%20code/cosine%20value3.PNG)
  
 6) Video Link:
-https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4
-[ICP-3 Triplet extraction](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4)
-
+[ICP-5 video](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/icp-5.3gp)
 
 F. Conclusion :
-1) In this ICP I have learned how to read the data from the text and we have done the triplet extraction
-
+1) In this ICP 5 have learned how to read the text files and perform the operations to do DFand IDF to find the top-10words
