@@ -259,6 +259,140 @@ In my opinion the best value is
 
 Because as consider as the BASE coherence the value the hyperparameters is nearer to the coherence score = 0.423
 
+5)Screen shots of code and Data analysis tasks : 
+10)	Now we are going the perform the task 
+a.	Pick 3 hyperparameters and change their values (you may need to find the allowable values for those hyper parameters). Note once you picked the 3 hyperparameters you need to use them for all the other runs but only need to change the values. 
+b.	Find the coherence score and record it.
+c.	show your pyLDAvis visualization.
+
+“”#LDA
+ldamodel = gensim.models.ldamodel.LdaModel(corpus, num_topics = 8, id2word=dictionary, passes=8, 
+                                           alpha=1, eta=0.40)
+#saving the model
+ldamodel.save('model_combined.gensim')
+topics = ldamodel.print_topics(num_words=5)
+print('\n')
+print("Now printing the topics and their composition")
+print("This output shows the Topic-Words matrix for the 7 topics created and the 4 words within each topic")
+for topic in topics:
+   print(topic)
+
+””
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%201%20st%20one.PNG)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%202nd%20one.PNG)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%203rd%20one-1.PNG)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%203rd%20one-2.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%204th%20one-1.PNG)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%204th%20one-2.PNG)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%205th%20one-1.PNG)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%205th%20one-2.PNG)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%206th%20one-1.PNG)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%206th%20one-2.PNG)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%207th%20one-1.PNG)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/LDA%20hyper%20parameters%20for%207th%20one-2.PNG)
+•	Coherence values for all the runs
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/coherence%20for%20the%201st%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/coherence%20for%20the%202nd%20parameter.PNG) 
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/coherence%20for%20the%203rd%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/coherence%20for%20the%204th%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/coherence%20for%20the%205th%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/coherence%20for%20the%206th%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/coherence%20for%20the%207th%20parameter.PNG)
+•	Similarities values value for all the runs
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/similarity%20for%20the%20first%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/similarity%20for%20the%20second%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/similarity%20for%20the%20third%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/similarity%20for%20the%20fourt%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/similarity%20for%20the%20fifth%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/similarity%20for%20the%20sixth%20parameter.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/similarity%20for%20the%20seventh%20parameter.PNG)
+
+•	Visualization for all the runs
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%201st%20one.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%202nd%20one-1.PNG
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%202nd%20one-2.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%203rd%20one-1.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%203rd%20one-2.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%204th%20one-1.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%204th%20one-2.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%205th%20one-1.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%205th%20one-2.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%206th%20one-1.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%206th%20one-2.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%207th%20one-1.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Totall%20screen%20shots/visualization%20topic%20for%207th%20one-2.PNG)
+
+
+3) Write down the coherence scores,  the 3 hyperparameters and their values, and compare them with each other and with the base line source code values (coherence score = 0.423).
+
+•	The coherence score for each run is as below
+o	 Coherence Score:  0.3892310862024415
+o	Coherence Score:  0.43235386153527855
+o	Coherence Score:  0.41153186153522664
+o	Coherence Score:  0.41871961535226648
+o	Coherence Score:  0.41190790506352367
+o	Coherence Score:  0.415971427083969285
+o	Coherence Score:  0.378382511384576412
+o	
+By comparing with the base code COHERENCE (coherence score = 0.423).
+
+The 3 hyperparameters and their values :
+
+ldamodel = gensim.models.ldamodel.LdaModel(corpus, num_topics = 7, id2word=dictionary, passes=8, alpha='auto', eta='auto')
+
+ldamodel = gensim.models.ldamodel.LdaModel(corpus, num_topics = 5, id2word=dictionary, passes=8, alpha=0.63, eta='auto')
+
+ldamodel = gensim.models.ldamodel.LdaModel(corpus, num_topics = 7, id2word=dictionary, passes=8, alpha=0.63, eta=0.63)
+
+ldamodel = gensim.models.ldamodel.LdaModel(corpus, num_topics = 6, id2word=dictionary, passes=8, alpha='auto', eta=0.63)
+
+ldamodel = gensim.models.ldamodel.LdaModel(corpus, num_topics = 4, id2word=dictionary, passes=8, alpha=0.34, eta=0.63)
+
+ldamodel = gensim.models.ldamodel.LdaModel(corpus, num_topics = 5, id2word=dictionary, passes=8,alpha=0.72, eta=0.40)
+
+ldamodel = gensim.models.ldamodel.LdaModel(corpus, num_topics = 8, id2word=dictionary, passes=8, alpha=1.1, eta=0.40)
+
+
+4) Justify your selection of 3 hyperparameters and their respective values in each of these runs. 
+
+•	As per the documentation present in the LDA model I have considered the three hyperparameters as num_topics, alpha, eta
+o	num_topics (int, optional) – The number of requested latent topics to be extracted from the training corpus
+o	alpha ({float, numpy.ndarray of float, list of float, str}, optional) –
+•	scalar for a symmetric prior over document-topic distribution,
+•	1D array of length equal to num_topics to denote an asymmetric user defined prior for each topic.
+•	’symmetric’: (default) Uses a fixed symmetric prior of 1.0 / num_topics,
+•	’asymmetric’: Uses a fixed normalized asymmetric prior of 1.0 / (topic_index + sqrt(num_topics)),
+•	’auto’: Learns an asymmetric prior from the corpus (not available if distributed==True).
+
+o	eta ({float, numpy.ndarray of float, list of float, str}, optional) –
+	scalar for a symmetric prior over topic-word distribution,
+	1D array of length equal to num_words to denote an asymmetric user defined prior for each word,
+	matrix of shape (num_topics, num_words) to assign a probability for each word-topic combination.
+	’symmetric’: (default) Uses a fixed symmetric prior of 1.0 / num_topics,
+	’auto’: Learns an asymmetric prior from the corpus.
+•	From the above words I have considered as one value as AUTO, and remaining values as numeric.
+
+
+
+5) In your opinion, for each of these 3 hyperparameters what is the best value and why ?  
+
+In my opinion the best value is 
+“ldamodel = gensim.models.ldamodel.LdaModel(corpus, num_topics = 7, id2word=dictionary, passes=8, alpha=0.63, eta=0.63)”
+
+Because as consider as the BASE coherence the value the hyperparameters is nearer to the coherence score = 0.423
+
+
 
 6) Video Link:
 https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4
