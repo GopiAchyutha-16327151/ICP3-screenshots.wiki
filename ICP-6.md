@@ -395,10 +395,9 @@ Because as consider as the BASE coherence the value the hyperparameters is neare
 
 
 6) Video Link:
-https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4
-[ICP-3 Triplet extraction](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4)
+[ICP-6](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/icp%206.mp4)
 
 
 F. Conclusion :
-1) In this ICP I have learned how to read the data from the text and we have done the triplet extraction
+1) In this ICP I have learned how to read the data from the CSV file and perform the operations on hyperparameters
 
