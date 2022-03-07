@@ -23,8 +23,8 @@
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/screenshots/data_props.JPG)
 
 7)Now we are going to show the visualization of the Ontology created using the web site and we have to upload the ontology and the visualization of the ontology is as below
-![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/screenshots/visualization.JPG)
-![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/screenshots/son_visualization.JPG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/visual.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/son.PNG)
 
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/screenshots/Father.PNG)
 
@@ -38,8 +38,8 @@
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/screenshots/data_props.JPG)
 
 4)Now we are going to show the visualization of the Ontology created using the web site and we have to upload the ontology and the visualization of the ontology is as below
-![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/screenshots/visualization.JPG)
-![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/screenshots/son_visualization.JPG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/visual.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/son.PNG)
 
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/screenshots/Father.PNG)
 
