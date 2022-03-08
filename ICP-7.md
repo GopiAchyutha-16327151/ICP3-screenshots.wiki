@@ -48,9 +48,7 @@
 
 
 5) Video Link:
-https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4
-[ICP-3 Triplet extraction](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4)
-
+[ICP - 7 Video](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/ICP-7.mp4)
 
 F. Conclusion :
 1) In this ICP I have learned how to read the data from the text and we have done the triplet extraction
