@@ -51,5 +51,4 @@
 [ICP - 7 Video](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/ICP-7.mp4)
 
 F. Conclusion :
-1) In this ICP I have learned how to read the data from the text and we have done the triplet extraction
-
+1) In this ICP I have learned how to create the classes and sub classes and how to visualize the Ontologies
