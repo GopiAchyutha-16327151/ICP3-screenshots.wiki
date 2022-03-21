@@ -64,6 +64,7 @@ if tuples_to_list != []:
 10)Now we are going to show the visualization of the Ontology created using the web site and we have to upload the ontology and the visualization of the ontology is as below
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/webowl1.PNG)
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/webowl2.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/3rd%20visualization.PNG)
 
 
 
@@ -128,6 +129,8 @@ if tuples_to_list != []:
 10)Now we are going to show the visualization of the Ontology created using the web site and we have to upload the ontology and the visualization of the ontology is as below
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/webowl1.PNG)
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/webowl2.PNG)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/3rd%20visualization.PNG)
+
 
 
 5) Video Link:
