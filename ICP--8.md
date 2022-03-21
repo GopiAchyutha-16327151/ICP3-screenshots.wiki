@@ -10,8 +10,8 @@
 import spacy
 !pip install textacy
 import textacy
-.
-https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/installation%20of%20required%20libraries.PNG)
+
+![](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/installation%20of%20required%20libraries.PNG)
  
 
 2) Now after installing the libraries we are going to read the input files and perform the required operation
@@ -127,13 +127,11 @@ if tuples_to_list != []:
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/object%20property.PNG)
 10)Now we are going to show the visualization of the Ontology created using the web site and we have to upload the ontology and the visualization of the ontology is as below
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/webowl1.PNG)
-https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/webowl2.PNG)
+![](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/webowl2.PNG)
 
 
 5) Video Link:
-https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4
-[ICP-3 Triplet extraction](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Triplet.mp4)
-
+[ICP-8](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/totall%20screenshot/icp-8.mp4)
 
 F. Conclusion :
 1) In this ICP I have learned how to read the data from the text and we have done the triplet extraction
