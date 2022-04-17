@@ -113,6 +113,8 @@ Change the batch size and report the difference in model performance if any
 
 f) Report all the changes into a tabular form for easy comparison.
 
+[Comparsion of hyper parameters](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/comparision%20of%20tables.xlsx)
+
 
 5) Video Link:
 
