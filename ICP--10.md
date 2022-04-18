@@ -117,9 +117,10 @@ f) Report all the changes into a tabular form for easy comparison.
 
 
 5) Video Link:
+[ICP-10](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Video/ICP-10.mp4)
 
 6) Conclusion
-
+We have learned how to read the data from input file, and we also seen the steps for performing the tasks and know the results for the items in the dataset.
 
 
 
