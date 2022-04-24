@@ -21,17 +21,22 @@ To build a model, I have considered the below hyperparameters.
 •	pool_size - The size of the smaller matrix that will be overlaid upon the feature map. In this example, we will use a value of 2, which indicates that our pooling matrix will be a 2x2 matrix.
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Screenshots/4.png)
 Once done with the hyperparameters, we need to build the model with those. Every Keras model is either built using the Sequential class, which represents a linear stack of layers, or the functional Model class, which is more customizable. We’ll be using the simpler Sequential model since our CNN will be a linear stack of layers. The first layer in any Sequential model must specify the input_shape, so we do so on Conv2D. Once this input shape is specified, Keras will automatically infer the shapes of inputs for later layers. The output Softmax layer has 10 nodes, one for each class.
-![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Screenshots/5.png)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Screenshots/5a.png)
+
 Before we can begin training, we need to configure the training process. We decide on 3 key factors during the compilation.
 •	The optimizer. We’ll stick with a pretty good default: the Adam gradient-based optimizer.
 •	The loss function. Since we’re using a Softmax output layer, we’ll use the Cross-Entropy loss. Keras distinguishes between binary_crossentropy (2 classes) and categorical_crossentropy (>2 classes), so we’ll use the latter.
 •	A list of metrics. Since this is a classification problem, we’ll just have Keras report on the accuracy metric.
-![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Screenshots/5a.png)
 The next step is Model training. Training a model in Keras used by calling fit() function.
  ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Screenshots/5b.png)
+
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Screenshots/5.png)
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Screenshots/6.png)
+
 With this model, we achieved an accuracy of 0.5958.
 In the last step, We are displaying the model outcomes with actual values.
-https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Screenshots/6.png)
+
 D. Video Link:  
 E. Conclusion:
 •	i. What you have learned from the ICP - In this ICP, I have learned how to build a basic CNN model and finding the Accuracy of the model.
