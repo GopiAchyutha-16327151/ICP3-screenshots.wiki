@@ -37,6 +37,8 @@ The next step is Model training. Training a model in Keras used by calling fit()
 With this model, we achieved an accuracy of 0.5958.
 In the last step, We are displaying the model outcomes with actual values.
 
+![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Screenshots/7.png)
+
 D. Video Link:  
 E. Conclusion:
 •	i. What you have learned from the ICP - In this ICP, I have learned how to build a basic CNN model and finding the Accuracy of the model.
