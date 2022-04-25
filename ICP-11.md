@@ -39,7 +39,7 @@ In the last step, We are displaying the model outcomes with actual values.
 
 ![]( https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/Screenshots/7.png)
 
-D. Video Link:  
+D. Video Link:  [ICP-11](https://github.com/GopiAchyutha-16327151/ICP3-screenshots/blob/main/ICP-11.mp4)
 E. Conclusion:
 •	i. What you have learned from the ICP - In this ICP, I have learned how to build a basic CNN model and finding the Accuracy of the model.
 •	ii. What challenges you have faced - I have not faced any major challenges while doing the assignment.
